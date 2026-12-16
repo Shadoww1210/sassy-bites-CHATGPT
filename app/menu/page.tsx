@@ -1,2 +1,3 @@
-import {ProductCard,pizzas,extras} from "../site";
+import {ProductCard} from "../site";
+import {pizzas,extras} from "../data";
 export default function Menu(){return <main className="inner-page"><section className="page-hero"><span className="eyebrow">THE GOOD STUFF</span><h1>THE <em>MENU.</em></h1><p>Come hungry. Leave happy. There's something for every craving.</p></section><section className="section-wrap menu-section"><h2>Pizza <em>favourites</em></h2><div className="product-grid">{pizzas.map(p=><ProductCard key={p.name} {...p}/>)}</div><h2 className="menu-subhead">Beyond the <em>pizza box</em></h2><div className="product-grid">{extras.map(p=><ProductCard key={p.name} {...p}/>)}</div><p className="fine-print">Menu and prices are sample placeholders and should be confirmed by Sassy Bites before publishing.</p></section></main>}
