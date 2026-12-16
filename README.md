@@ -1,6 +1,6 @@
-# Sassy Bites
+# The Tiwari Store
 
-A responsive multi-page restaurant website for Sassy Bites, a pizza and fast-food brand in Raipur, Chhattisgarh.
+A responsive multi-page restaurant website for The Tiwari Store, a pizza and fast-food brand in Raipur, Chhattisgarh.
 
 ## Tech stack
 
